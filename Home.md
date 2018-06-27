@@ -1,0 +1,1 @@
+Web sitesinin içinde kolayca gezinmek ve butonların labelların textboxların ne işe yaradığınızı anlamanızı sağlayacak akışdır
